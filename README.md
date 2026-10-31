@@ -2,13 +2,17 @@
 
 **DevOps Engineer · Bremen, Germany**
 
+[Visit my portfolio →](https://tybies.github.io/)
+
 I work with Docker, AWS and CI/CD, building on a software development background. My experience combines an internal DevOps project at PEC with hands-on Terraform and Kubernetes training projects.
 
 ## Technical experience
 
 ### Professional experience — PEC
 
-Internal DevOps project work with **Docker, Docker Compose, GitHub Actions and Amazon CloudWatch**: container-based application environments, CI/CD workflows and monitoring.
+Internal DevOps project work with **Docker and Amazon CloudWatch**, including application monitoring and contributing to the transition from Nginx to Caddy.
+
+My broader professional experience also includes Docker Compose and CI/CD with GitHub Actions.
 
 ### Training — DataScientest, 2025
 
@@ -17,7 +21,7 @@ Infrastructure responsibility within a team bootcamp project:
 - **Terraform and AWS:** infrastructure configuration with Terraform state stored in S3.
 - **GitHub Actions:** AWS authentication using OIDC and IAM roles.
 - **Kubernetes:** application deployments and Services on AWS.
-- **GitOps with ArgoCD:** synchronisation across separate application, release and infrastructure repositories.
+- **GitOps with ArgoCD:** a workflow using separate application, release and infrastructure repositories, with ArgoCD synchronising deployment configuration to Kubernetes.
 
 These are training-project experiences, distinct from my professional work at PEC.
 
