@@ -6,7 +6,7 @@ I’m a software engineer based in Bremen. I’ve deployed and monitored applica
 
 ### Current work: xride
 
-I’m building xride, a private ride-booking project based on subscriptions rather than a commission per trip. I use it to explore a practical question: can one coding agent handle a development task if it knows where to look and when to stop for review? For each step, I specify which files the agent should read and what I’ll check before it moves on. That’s how I’m applying the Interpretable Context Methodology (ICM) during development. [How this approach could work for a business (in German).](https://tybies.github.io/blog/ki-im-unternehmen-kontext-und-kosten/)
+I’m building xride, a ride-booking project designed around subscriptions rather than a commission per trip. The [public code snapshot](https://github.com/TYBies/xride-public) includes the booking rules, tests and a sample task brief; the full application is still in development. I use it to explore a practical question: can one coding agent handle a development task if it knows where to look and when to stop for review? For each step, I specify which files the agent should read and what I’ll check before it moves on. That’s how I’m applying the Interpretable Context Methodology (ICM) during development. [How this approach could work for a business (in German).](https://tybies.github.io/blog/ki-im-unternehmen-kontext-und-kosten/)
 
 ### Selected work
 
