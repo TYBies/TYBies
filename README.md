@@ -1,6 +1,6 @@
 ![Oluwatoyin Balogun — DevOps and AI Integration](./assets/profile-banner.svg)
 
-I’m based in Bremen and looking for a junior DevOps or AI integration role. I’ve deployed applications with Docker, monitored them in AWS CloudWatch and built an API for processing business documents.
+I’m a software engineer based in Bremen. I’ve deployed and monitored applications with Docker and AWS CloudWatch and designed an API for AI-assisted document processing. I’m open to DevOps and AI integration roles.
 
 **[Email me about a role](mailto:oluwatoyinbalogun583@gmail.com?subject=Engineering%20opportunity%20for%20Oluwatoyin)** · [LinkedIn](https://www.linkedin.com/in/oluwatoyin-balogun-a8375a89/) · [English portfolio](https://tybies.github.io/) · [Deutsches Portfolio](https://tybies.github.io/de/)
 
