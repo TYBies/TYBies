@@ -1,40 +1,21 @@
-# Oluwatoyin Balogun
+![Oluwatoyin Balogun — DevOps and AI Integration](./assets/profile-banner.svg)
 
-**DevOps Engineer · Bremen, Germany**
+**Bremen, Germany** · [Portfolio in English](https://tybies.github.io/) · [Portfolio auf Deutsch](https://tybies.github.io/de/) · [LinkedIn](https://www.linkedin.com/in/oluwatoyin-balogun-a8375a89)
 
-[Visit my portfolio →](https://tybies.github.io/)
-
-I work with Docker, AWS and CI/CD, building on a software development background. My experience combines an internal DevOps project at PEC with hands-on Terraform and Kubernetes training projects.
-
-## Technical experience
-
-### Professional experience — PEC
-
-Internal DevOps project work with **Docker and Amazon CloudWatch**, including application monitoring and contributing to the transition from Nginx to Caddy.
-
-My broader professional experience also includes Docker Compose and CI/CD with GitHub Actions.
-
-### Training — DataScientest, 2025
-
-Infrastructure responsibility within a team bootcamp project:
-
-- **Terraform and AWS:** infrastructure configuration with Terraform state stored in S3.
-- **GitHub Actions:** AWS authentication using OIDC and IAM roles.
-- **Kubernetes:** application deployments and Services on AWS.
-- **GitOps with ArgoCD:** a workflow using separate application, release and infrastructure repositories, with ArgoCD synchronising deployment configuration to Kubernetes.
-
-These are training-project experiences, distinct from my professional work at PEC.
+I design APIs for document processing and work on how applications are tested, deployed and monitored.
 
 ## Selected work
 
-### [Document Splitting Service](https://github.com/TYBies/document-splitting-service)
+**[Document Splitting Service →](https://github.com/TYBies/document-splitting-service)**
 
-An **AI-assisted Python prototype** for grouping scanned pages into documents. The implementation separates boundary detection, separator-page detection and document assembly, with a FastAPI interface and filesystem/provider adapters. The repository includes regression tests for pipeline configuration and page grouping.
+An AI-assisted Python prototype that groups scanned pages into separate documents. Explore the [implementation](https://github.com/TYBies/document-splitting-service/tree/main/src/document_splitting_service) or the [tests for boundary detection and page grouping](https://github.com/TYBies/document-splitting-service/tree/main/tests/agents).
 
-This is prototype work, not a claim of audited accuracy or production readiness.
+**[AWS infrastructure and GitOps delivery →](https://tybies.github.io/#infra)**
 
-## Contact
+In a DataScientest team project, I provisioned AWS infrastructure with Terraform and deployed applications and Services to Kubernetes. We used S3 for Terraform state, OIDC and IAM roles for GitHub Actions, and Argo CD to sync deployments from Git. This was bootcamp work, separate from my professional experience.
 
-For DevOps opportunities and professional enquiries, connect with me on [LinkedIn](https://www.linkedin.com/in/oluwatoyin-balogun-a8375a89).
+## Professional experience
 
-[GitHub](https://github.com/TYBies)
+**AI integration · Smart-Store** — I designed a FastAPI interface and Pydantic validation for a document-processing pipeline, directed implementation with Claude Code and OpenAI Codex, and checked processing steps with pytest. Docker Compose and GitHub Actions handled deployment and delivery automation.
+
+**DevOps · PEC** — I worked on Docker deployments and AWS CloudWatch monitoring, and contributed to a container-based migration from Nginx to Caddy.
